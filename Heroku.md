@@ -29,7 +29,7 @@ The allhands client installed as a global nodejs package. Follow this guide to i
 6. Exit the allhands client app by typing *ctrl-c* 
 7. Exit out of the allhands-server by typing *ctrl-c*. 
 8. Open the Heroku app dashboard at https://dashboard.heroku.com/apps
-9. Create a new app
+9. Create a new app by clicking the *New* button and selecting *Create new app*
 10. Give it a unique name, and write this down somewhere handy. 
 11. Go back to the terminal window where you ran the all-hands server, and log in to the Heroku CLI ```heroku login``` this will take you to a web page to authorize. Once signed in, return to the Terminal
 12. Add your Heroku app to the allhands-server by typing ```heroku git:remote -a nameOfYourApp``` which should return the following response ```set git remote heroku to https://git.heroku.com/nameOfYourApp.git```
